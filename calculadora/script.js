@@ -1,1 +1,3 @@
-const resultado = document.getElementById("result");
+const paragrafo = document.querySelector("#visor");
+
+console.log(paragrafo);
