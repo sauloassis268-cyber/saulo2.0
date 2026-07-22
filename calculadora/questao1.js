@@ -30,20 +30,13 @@ if (input.value <= 12) {
 function alterar (valorinformado) {
     if (valorinformado <= 12) {
         paragrafo.textContent = "Você é uma criança.";
+         paragrafo.style.color = "red";
     } else if (valorinformado >= 13 && valorinformado < 18) {
-        paragrafo.textContent = "Você é um adolescente.";   
+        paragrafo.textContent = "Você é um adolescente."; 
+         paragrafo.style.color = "orange";  
     } else {
         paragrafo.textContent = "Você é um adulto.";
+         paragrafo.style.color = "green";
     } 
 }
 
-
-function alterarcortexto (valorinformado) {
-    if (valorinformado <= 12) {
-        paragrafo.style.color = "red";
-    } else if (valorinformado >= 13 && valorinformado < 18) {
-        paragrafo.style.color = "orange";   
-    } else {
-        paragrafo.style.color = "green";
-    }  
-}
