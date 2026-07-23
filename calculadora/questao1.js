@@ -16,19 +16,13 @@ botaoenviar.addEventListener("click",() => {
 });
 
 
-if (input.value <= 12) {
-    if (input.value <= 12) {
-        paragrafo.textContent = "Você é uma criança." ; 
-    } else if (input.value >= 13 && input.value <= 18) {
-        paragrafo.textContent = "Você é um adolescente.";  
-    } else {
-        paragrafo.textContent = "Você é um adulto."; 
-    }   
-}
-// precisamos fazer a saida agora, para isso vamos criar uma função que vai receber o valor do input e vai fazer a verificação da idade e exibir a mensagem correta no paragrafo.
-
 function alterar (valorinformado) {
+    if (valorinformado === "") {
+        paragrafo.textContent = "Digite uma idade.";
+        return;
+    }
     if (valorinformado <= 12) {
+
         paragrafo.textContent = "Você é uma criança.";
          paragrafo.style.color = "red";
     } else if (valorinformado >= 13 && valorinformado < 18) {
@@ -39,4 +33,3 @@ function alterar (valorinformado) {
          paragrafo.style.color = "green";
     } 
 }
-
